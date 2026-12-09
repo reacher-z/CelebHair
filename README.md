@@ -34,11 +34,8 @@ CelebHair adds hairstyle and face-shape labels to images from CelebA. The origin
 
 Hairmony includes CelebHair in its comparison of hairstyle datasets by class coverage, annotation scheme, and image count. Its real-image evaluation uses an annotated FairFace subset. [Hairmony, Table 4](https://arxiv.org/html/2410.11528v1#A1.T4)
 
-## How to Train
+## Data access and face-shape experiment
 
-```shell
-./darknet detector train data/face.data cfg/face.cfg yolov4.conv.137 -map 
-```
-
-
-
+- Get the source images and original CelebA annotations from the [official CelebA downloads and usage agreement](https://mmlab.ie.cuhk.edu.hk/projects/CelebA.html). For the additional CelebHair attributes, see the [landmark feature formulas](https://arxiv.org/html/2104.06885v1#S3.T4) and [label schema](https://arxiv.org/html/2104.06885v1#S4.T5).
+- The [face-shape experiment](https://arxiv.org/html/2104.06885v1#S3.SS2) used YOLOv4 with 416 × 416 inputs and five classes. The paper describes 800 training and 200 test images per class, and [Table 2](https://arxiv.org/html/2104.06885v1#S3.T2) reports 95.73% average precision at an IoU threshold of 0.5.
+- The public tree contains the [Darknet implementation](faceshape_classification/darknet/) and [example detection files](faceshape_classification/darknet/results/), with six recorded detections across the heart and round classes. To rerun training, supply the annotated split, Darknet dataset and model configuration, and initial weights separately. The full CelebHair annotation archive is also separate from this repository.
