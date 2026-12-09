@@ -1,5 +1,9 @@
 # CelebHair
 
+CelebHair is a CelebA-based dataset for hairstyle recommendation. The KSEM 2021 paper describes its data collection, face-shape classification, and hairstyle classification.
+
+[Read the paper](https://doi.org/10.1007/978-3-030-82153-1_27) · [Research guide](https://yuxuan.world/research/papers/celebhair/) · [Citation metadata](CITATION.cff)
+
 ## CelebHair Framework
 
 A visual layout of our data collection framework: 
