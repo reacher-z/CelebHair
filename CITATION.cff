@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use CelebHair or this repository, please cite the KSEM 2021 paper below."
+type: dataset
+title: "CelebHair: A New Large-Scale Dataset for Hairstyle Recommendation Based on CelebA"
+authors:
+  - given-names: Yutao
+    family-names: Chen
+  - given-names: Yuxuan
+    family-names: Zhang
+  - given-names: Zhongrui
+    family-names: Huang
+  - given-names: Zhenyao
+    family-names: Luo
+  - given-names: Jinpeng
+    family-names: Chen
+repository-code: "https://github.com/reacher-z/CelebHair"
+url: "https://yuxuan.world/research/papers/celebhair/"
+doi: "10.1007/978-3-030-82153-1_27"
+keywords:
+  - hairstyle recommendation
+  - face shape classification
+  - celeba
+  - computer vision
+  - dataset
+preferred-citation:
+  type: conference-paper
+  title: "CelebHair: A New Large-Scale Dataset for Hairstyle Recommendation Based on CelebA"
+  authors:
+    - given-names: Yutao
+      family-names: Chen
+    - given-names: Yuxuan
+      family-names: Zhang
+    - given-names: Zhongrui
+      family-names: Huang
+    - given-names: Zhenyao
+      family-names: Luo
+    - given-names: Jinpeng
+      family-names: Chen
+  collection-title: "Knowledge Science, Engineering and Management (KSEM 2021), Lecture Notes in Computer Science"
+  year: 2021
+  start: 323
+  end: 336
+  doi: "10.1007/978-3-030-82153-1_27"
+  url: "https://link.springer.com/chapter/10.1007/978-3-030-82153-1_27"
